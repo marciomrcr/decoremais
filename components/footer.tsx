@@ -153,7 +153,7 @@ export default function Footer() {
             viewport={{ once: true }}
             className="space-y-4"
           >
-            <h4 className="text-lg font-semibold text-white">Agende Agora</h4>
+            <h4 className="text-lg font-semibold text-white">Fale conosco!</h4>
             <div className="space-y-3">
               <Button
                 asChild
@@ -162,16 +162,6 @@ export default function Footer() {
                 <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                   <FaWhatsapp className="h-4 w-4 mr-2" />
                   WhatsApp
-                </a>
-              </Button>
-              <Button
-                asChild
-                variant="outline"
-                className="w-full border-rose-gold text-rose-gold hover:bg-rose-gold hover:text-black"
-              >
-                <a href="tel:+5511999999999">
-                  <Phone className="h-4 w-4 mr-2" />
-                  Ligar
                 </a>
               </Button>
             </div>
