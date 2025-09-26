@@ -1,0 +1,166 @@
+{
+  "hero": {
+    "slides": [
+      {
+        "id": 1,
+        "image": {
+          "desktop": "/hero/slide1.jpg",
+          "mobile": "/hero/slide1.jpg"
+        },
+        "title": "Astronauta",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 2,
+        "image": {
+          "desktop": "/hero/slide2.jpg",
+          "mobile": "/hero/slide2.jpg"
+        },
+        "title": "Batizado",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 3,
+        "image": {
+          "desktop": "/hero/slide3.jpg",
+          "mobile": "/hero/slide3.jpg"
+        },
+        "title": "A Bela e a Fera",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 4,
+        "image": {
+          "desktop": "/hero/slide4.jpg",
+          "mobile": "/hero/slide4.jpg"
+        },
+        "title": "Fazendinha",
+        "subtitle": "",
+        "descricao": ""
+      },
+      {
+        "id": 5,
+        "image": {
+          "desktop": "/hero/slide5.jpg",
+          "mobile": "/hero/slide5.jpg"
+        },
+        "title": "Gratidão",
+        "subtitle": "",
+        "descricao": ""
+      }
+    ]
+  },
+  "temas": [
+    "/temas/imagem1.jpg",
+    "/temas/imagem2.jpg",
+    "/temas/imagem3.jpg",
+    "/temas/imagem4.jpg",
+    "/temas/imagem5.jpg"
+  ],
+  "personalizados": [
+    {
+      "id": 1,
+      "name": "Kit Festa Completo",
+      "subtitle": "Para 20 pessoas",
+      "originalPrice": 189.9,
+      "price": 149.9,
+      "discount": 21,
+      "image": "/personalizados/imagem1.jpg",
+      "features": [
+        "4 Doces Gourmet",
+        "2 Bolos Temáticos",
+        "30 Salgadinhos",
+        "Entrega Grátis"
+      ],
+      "badge": "MAIS VENDIDO",
+      "badgeColor": "bg-red-500",
+      "urgency": "Últimas 3 unidades!",
+      "social": "127 pessoas compraram hoje"
+    },
+    {
+      "id": 2,
+      "name": "Bolo Personalizado",
+      "subtitle": "Sabor à sua escolha",
+      "originalPrice": 89.9,
+      "price": 69.9,
+      "discount": 22,
+      "image": "/personalizados/imagem2.jpg",
+      "features": [
+        "Recheio Premium",
+        "Decoração Única",
+        "Serve 8-10 pessoas",
+        "Foto Comestível"
+      ],
+      "badge": "OFERTA RELÂMPAGO",
+      "badgeColor": "bg-orange-500 animate-pulse",
+      "urgency": "Oferta acaba em 4h",
+      "social": "89 pessoas compraram hoje"
+    },
+    {
+      "id": 3,
+      "name": "Cesta de Doces Finos",
+      "subtitle": "Seleção premium",
+      "originalPrice": 119.9,
+      "price": 89.9,
+      "discount": 25,
+      "image": "/personalizados/imagem3.jpg",
+      "features": [
+        "12 Doces Artesanais",
+        "Embalagem Luxo",
+        "Brigadeiros Gourmet",
+        "Cartão Personalizado"
+      ],
+      "badge": "PRESENTE IDEAL",
+      "badgeColor": "bg-purple-500",
+      "urgency": "Edição limitada",
+      "social": "64 pessoas compraram hoje"
+    }
+  ],
+  "decoracoes": [
+    {
+      "id": 1,
+      "name": "Eudora Glam",
+      "descricao": "",
+      "image": "/decoracoes/slide1.jpg",
+      "categoria": "Base"
+    },
+    {
+      "id": 2,
+      "name": "Paleta de Sombras Luxo",
+      "descricao": "",
+      "image": "/decoracoes/slide2.jpg",
+      "categoria": "Sombras"
+    },
+    {
+      "id": 3,
+      "name": "Batom Matte Exclusivo",
+      "descricao": "",
+      "image": "/decoracoes/slide3.jpg",
+      "categoria": "Batons"
+    },
+    {
+      "id": 4,
+      "name": "Shampoo Siàge",
+      "descricao": "",
+      "image": "/decoracoes/slide4.jpg",
+      "categoria": "Hair Care"
+    },
+    {
+      "id": 5,
+      "name": "Cuidados com a pele",
+      "descricao": "",
+      "image": "/decoracoes/slide5.jpg",
+      "categoria": "Skincare"
+    },
+    {
+      "id": 6,
+      "name": "Niina Secrets Celebrate",
+      "descricao": "",
+      "image": "/decoracoes/slide6.jpg",
+      "categoria": "Acessórios"
+    }
+  ]
+}
